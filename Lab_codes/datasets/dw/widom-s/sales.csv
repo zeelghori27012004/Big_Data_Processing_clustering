@@ -1,0 +1,15 @@
+StoreID,ItemID,CustID,Price
+store1,item1,cust1,10
+store1,item1,cust2,15
+store1,item2,cust1,30
+store1,item2,cust2,35
+store1,item2,cust2,45
+store1,item3,cust1,50
+store1,item3,cust1,55
+store2,item3,cust2,60
+store2,item1,cust2,65
+store2,item2,cust1,90
+store2,item2,cust1,95
+store2,item2,cust1,95
+store2,item2,cust2,90
+store2,item2,cust2,90
